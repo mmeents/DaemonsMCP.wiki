@@ -144,7 +144,7 @@ Compared to V2.x:
 
 ## 📚 Documentation
 
-For detailed tool documentation, see [TOOLS.md](docs/TOOLS.md) - Complete reference for all 26 MCP tools.
+For detailed tool documentation, see [TOOLS.md](https://github.com/mmeents/DaemonsMCP/wiki/Version-2.4-Tools) - Complete reference for all 26 MCP tools.
 
 ## ⚡ Quick Start
 
@@ -609,7 +609,7 @@ DaemonsMCP V2.4.0 provides 26 MCP tools across 4 categories:
 - `restore-todo` - Revert completion
 - `mark-todo-cancel` - Cancel task
 
-**See [TOOLS.md](docs/TOOLS.md) for complete documentation with examples**
+**See [TOOLS.md](https://github.com/mmeents/DaemonsMCP/wiki/Version-2.4-Tools) for complete documentation with examples**
 
 ## 🤝 Contributing
 
