@@ -19,9 +19,11 @@ Complete guide to installing and configuring DaemonsMCP Version 3.
      - SQL Server Standard/Enterprise (production)
    - Download: https://www.microsoft.com/sql-server/sql-server-downloads
 
-3. **Visual Studio 2022** or **VS Code**
-   - VS 2022: https://visualstudio.microsoft.com/
+3. **Visual Studio 2022** or **VS Code** usually both.
+   - VS 2022: https://visualstudio.microsoft.com/    
+     - used to run and edit the server for the config and Angular config viewer. 
    - VS Code: https://code.visualstudio.com/ + C# extension
+     - used to run the config viewer app.
 
 ### Optional (for Web UI)
 
