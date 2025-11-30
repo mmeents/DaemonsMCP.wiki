@@ -103,7 +103,7 @@ DaemonsMCP is a comprehensive C# MCP (Model Context Protocol) service that provi
 
 ### 🐛 Major Bug Fixes
 
-**V3 Regression Fixes** (prevented runaway scenarios)
+**V2.3 Regression Fixes** (prevented runaway scenarios)
 - Fixed file watcher infinite loop when nodes updated
 - Resolved race conditions in hot reload system
 - Prevented recursive save operations
