@@ -535,7 +535,7 @@ DaemonsMCP includes enterprise-grade security features:
 2. ConfigViewer's `RepositoryFileWatcher` detects `Storage.pktbs` change
 3. UI shows "Reload" prompt in status bar
 4. User clicks reload to see updated nodes
-5. Vice versa: ConfigViewer changes immediately available to Claude
+5. Vice versa: ConfigViewer changes are immediately available to Claude
 
 **Technology:**
 - WinForms with modern flat design
@@ -613,7 +613,7 @@ DaemonsMCP V2.4.0 provides 26 MCP tools across 4 categories:
 
 ## 🤝 Contributing
 
-Contributions welcome! See our [contributing guidelines](docs/CONTRIBUTING.md) for details.
+Contributions welcome! See our contributing guidelines (docs/CONTRIBUTING.md) for details.
 
 Areas of interest:
 - Performance optimizations
@@ -627,13 +627,13 @@ Areas of interest:
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the MIT License - see the LICENSE.md file for details.
 
 ## 🙏 Acknowledgments
 
 - Built on the [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) specification
 - Powered by [MCPSharp](https://github.com/afrise/MCPSharp) for robust JSON-RPC transport
-- PackedTables.NET for efficient binary data storage
+- [PackedTables.NET](https://github.com/mmeents/PackedTables.NET) for efficient binary data storage
 - Microsoft.CodeAnalysis (Roslyn) for C# parsing
 - Special thanks to the MCP community and Claude Desktop!
 
@@ -641,7 +641,6 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 
 - **Issues**: [GitHub Issues](https://github.com/mmeents/DaemonsMCP/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/mmeents/DaemonsMCP/discussions)
-- **Documentation**: [docs/](docs/)
 
 ---
 
