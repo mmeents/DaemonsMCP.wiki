@@ -25,7 +25,6 @@ Version 3 represents a complete architectural overhaul of DaemonsMCP, transition
 ### Getting Started
 - [Installation & Setup](./V3-Installation)
 - [Configuration Guide](./V3-Configuration)
-- [Quick Start Tutorial](./V3-Quick-Start)
 
 ### Architecture
 - [System Architecture](./V3-Architecture)
@@ -56,45 +55,45 @@ Version 3 represents a complete architectural overhaul of DaemonsMCP, transition
 ## 🏗️ Architecture Overview
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                     Client Applications                      │
+│                     Client Applications                     │
 ├──────────────────────┬──────────────────────────────────────┤
 │   Claude Desktop     │        Web Browser                   │
 │   (MCP Protocol)     │        (Angular SPA)                 │
 └──────────┬───────────┴────────────┬─────────────────────────┘
            │                        │
-           │ JSON-RPC              │ HTTP/REST
+           │ JSON-RPC               │ HTTP/REST
            │                        │
-┌──────────▼────────────────────────▼─────────────────────────┐
-│                      DaemonsMCP Host                         │
-├──────────────────────────────────────────────────────────────┤
-│  MCPSharp Server     │        ASP.NET Core API              │
-└──────────┬───────────┴────────────┬─────────────────────────┘
-           │                        │
-           └────────┬───────────────┘
+┌──────────▼───────────┐            │
+│  DaemonsMCP Host     │            │
+└──────────┬───────────┘  ┌─────────▼──────────────────────────────────────────┐
+           │              │                   ASP.NET Core API                 │
+           │              └─┬──────────────────────────────────────────────────┘
+           │                │
+           └────────┬───────┘
                     │ MediatR Commands/Queries
                     │
          ┌──────────▼──────────────────────┐
          │    Application Layer (CQRS)     │
-         │  - FileSystem Handlers           │
-         │  - Items Handlers                │
-         │  - Indexing Handlers             │
-         │  - Validation & Business Logic   │
+         │  - FileSystem Handlers          │
+         │  - Items Handlers               │
+         │  - Indexing Handlers            │
+         │  - Validation & Business Logic  │
          └──────────┬──────────────────────┘
                     │
          ┌──────────▼──────────────────────┐
-         │    Infrastructure Layer          │
-         │  - EF Core DbContext             │
-         │  - File Watcher Service          │
-         │  - Roslyn Code Parser            │
+         │    Infrastructure Layer         │
+         │  - EF Core DbContext            │
+         │  - File Watcher Service         │
+         │  - Roslyn Code Parser           │
          └──────────┬──────────────────────┘
                     │
          ┌──────────▼──────────────────────┐
-         │       SQL Server Database        │
-         │  - Projects                      │
-         │  - FileSystemNodes               │
-         │  - ObjectHierarchy               │
-         │  - Items & Types                 │
-         └──────────────────────────────────┘
+         │       SQL Server Database       │
+         │  - Projects                     │
+         │  - FileSystemNodes              │
+         │  - ObjectHierarchy              │
+         │  - Items & Types                │
+         └─────────────────────────────────┘
 ```
 
 ---
